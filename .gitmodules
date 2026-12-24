@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "vpndetection"]
+	path = vpndetection
+	url = https://github.com/vpndetection-io/sdk-r
